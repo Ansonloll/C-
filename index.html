@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="EEEE2065 C++">
+  <meta name="theme-color" content="#04aa6d">
+  <title>EEEE2065 C++ Study Guide</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2304aa6d'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='800' fill='%23ffffff'%3EC%2B%2B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <a class="brand" href="#home" aria-label="EEEE2065 Study Guide Home">
+          <span class="brand-pill">C++</span>
+          <span class="brand-text">EEEE2065 Study Guide</span>
+        </a>
+      </div>
+
+      <div class="topbar-search" role="search">
+        <div class="search-box">
+          <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Search topics, C++ syntax, traps..."
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Search topics, C++ syntax, and exam traps"
+            aria-controls="search-results"
+            aria-expanded="false"
+          >
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="lo-filters" role="group" aria-label="Filter topics by Exam Learning Outcome">
+          <button class="lo-filter-btn is-active" type="button" data-lo-filter="ALL" aria-pressed="true">All</button>
+          <button class="lo-filter-btn" type="button" data-lo-filter="LO1" aria-pressed="false">LO1</button>
+          <button class="lo-filter-btn" type="button" data-lo-filter="LO2" aria-pressed="false">LO2</button>
+          <button class="lo-filter-btn" type="button" data-lo-filter="LO3" aria-pressed="false">LO3</button>
+          <button class="lo-filter-btn" type="button" data-lo-filter="LO5" aria-pressed="false">LO5</button>
+        </div>
+        <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle light/dark mode">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="5"></line>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+            <line x1="4.22" y1="4.22" x2="6.34" y2="6.34"></line>
+            <line x1="17.66" y1="17.66" x2="19.78" y2="19.78"></line>
+            <line x1="2" y1="12" x2="5" y2="12"></line>
+            <line x1="19" y1="12" x2="22" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="6.34" y2="17.66"></line>
+            <line x1="17.66" y1="6.34" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Course lectures and topics">
+      <div class="sidebar-drawer-header">
+        <span class="sidebar-drawer-title">Syllabus Navigation</span>
+        <button id="sidebar-close" class="icon-btn" type="button" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="sidebar-progress" class="sidebar-progress" aria-live="polite"></div>
+      <div id="sidebar-filter-banner" class="sidebar-filter-banner" hidden></div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Lecture list"></nav>
+
+      <div class="sidebar-footer">
+        <button id="sync-open-btn" class="sync-open-btn" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <polyline points="1 20 1 14 7 14"></polyline>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"></path>
+            <path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"></path>
+          </svg>
+          <span>Sync Progress</span>
+        </button>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="page-root" class="reading-container"></div>
+    </main>
+  </div>
+
+  <div id="sync-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="sync-modal-title" class="modal-title">Sync Study Progress</h2>
+          <p class="modal-subtitle">Transfer your completed topics between laptop and iPad with a copy-paste code.</p>
+        </div>
+        <button id="sync-close-btn" class="icon-btn" type="button" aria-label="Close sync modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-section">
+        <label class="modal-label" for="sync-export-text">Your Progress Code (Save or Send)</label>
+        <textarea id="sync-export-text" class="modal-textarea" rows="3" readonly spellcheck="false" aria-label="Progress code to copy"></textarea>
+        <div class="modal-actions">
+          <button id="sync-copy-btn" class="btn btn-primary" type="button">Copy Code</button>
+          <span id="sync-export-meta" class="modal-meta"></span>
+        </div>
+      </div>
+
+      <hr class="modal-divider">
+
+      <div class="modal-section">
+        <label class="modal-label" for="sync-import-text">Paste a Code from Another Device</label>
+        <textarea id="sync-import-text" class="modal-textarea" rows="3" placeholder="Paste your Base64 sync code here..." spellcheck="false"></textarea>
+        <div class="modal-actions">
+          <button id="sync-merge-btn" class="btn btn-primary" type="button">Merge Progress</button>
+          <button id="sync-replace-btn" class="btn btn-secondary" type="button">Replace Progress</button>
+        </div>
+      </div>
+
+      <div id="sync-status" class="sync-status" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <script defer src="js/namespace.js"></script>
+  <script defer src="js/highlighter.js"></script>
+  <script defer src="js/diagrams.js"></script>
+  <script defer src="data/syllabus.js"></script>
+  <script defer src="data/lecture1.js"></script>
+  <script defer src="data/lecture2.js"></script>
+  <script defer src="data/lecture3.js"></script>
+  <script defer src="data/lecture4.js"></script>
+  <script defer src="data/lecture5.js"></script>
+  <script defer src="data/lecture6.js"></script>
+  <script defer src="data/lecture7.js"></script>
+  <script defer src="data/lecture8.js"></script>
+  <script defer src="data/lecture9.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
